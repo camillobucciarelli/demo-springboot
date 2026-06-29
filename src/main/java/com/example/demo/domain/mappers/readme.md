@@ -1,0 +1,1 @@
+Per gestire i mapper nel progetto potete vedere MapStruct https://www.baeldung.com/mapstruct
